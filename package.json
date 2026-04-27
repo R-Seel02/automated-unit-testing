@@ -1,0 +1,30 @@
+{
+  "name": "package",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/R-Seel02/automated-unit-testing#readme",
+  "bugs": {
+    "url": "https://github.com/R-Seel02/automated-unit-testing/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/R-Seel02/automated-unit-testing.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "course-offering.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "test:coverage": "node --experimental-vm-modules node_modules/.bin/jest --coverage"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "transform": {}
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "eslint": "^9.39.4",
+    "jest": "^30.3.0"
+  }
+}
